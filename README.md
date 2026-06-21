@@ -14,19 +14,46 @@ The **Marigold Meals Operations Dashboard** is a data analytics project built us
 
 ---
 
+## 📸 Dashboard Screenshots
+
+### 🏠 Page 1 — Overview
+> KPIs: Active Subscribers, Revenue, Average Rating, Total Deliveries, Churn by Area, On-Time %, Avg Drop Time
+
+![Overview Dashboard](screenshots/01_Overview.png)
+
+---
+
+### 🔄 Page 2 — Retention
+> Churned subscribers by area & tenure, Subscriber status distribution (Active vs Churned)
+
+![Retention Dashboard](screenshots/02_Retention.png)
+
+---
+
+### 🚚 Page 3 — Routes
+> Worst routes by delay, On-time performance by route, Deliveries per route
+
+![Routes Dashboard](screenshots/03_Routes.png)
+
+---
+
 ## 📁 Repository Structure
 
 ```
 📦 MarigoldMeals-PowerBI-Dashboard
-├── 📄 MarigoldMeals_PowerBI.pbix          # Main Power BI dashboard file
-├── 📄 MarigoldMeals_Dashboard.pdf         # Static PDF export of the dashboard
-├── 📊 MarigoldMeals_CleanedData_v1.xlsx   # Cleaned dataset – Version 1
-├── 📊 MarigoldMeals_CleanedData_v2.xlsx   # Cleaned dataset – Version 2 (updated)
+├── 📄 MarigoldMeals_PowerBI.pbix           # Main Power BI dashboard file
+├── 📄 MarigoldMeals_Dashboard.pdf          # Static PDF export of the dashboard
+├── 📊 MarigoldMeals_CleanedData_v1.xlsx    # Cleaned dataset – Version 1
+├── 📊 MarigoldMeals_CleanedData_v2.xlsx    # Cleaned dataset – Version 2 (updated)
 ├── 📘 MarigoldMeals_DataDictionary_v1.xlsx # Data dictionary – Version 1
 ├── 📘 MarigoldMeals_DataDictionary_v2.xlsx # Data dictionary – Version 2 (updated)
-├── 📋 Validation_Report.xlsx              # Data quality validation report
-├── 📝 Marigold Meals Insights Report.pdf  # Business insights & analysis report
-└── 📄 README.md                           # Project documentation (this file)
+├── 📋 Validation_Report.xlsx               # Data quality validation report
+├── 📝 Marigold Meals Insights Report.pdf   # Business insights & analysis report
+├── 📸 screenshots/                         # Dashboard page screenshots
+│   ├── 01_Overview.png
+│   ├── 02_Retention.png
+│   └── 03_Routes.png
+└── 📄 README.md                            # Project documentation (this file)
 ```
 
 ---

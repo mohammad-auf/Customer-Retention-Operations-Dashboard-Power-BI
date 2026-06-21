@@ -11,6 +11,9 @@ $RECYCLE.BIN/
 *.temp
 ~$*
 
+# Helper scripts (not part of project)
+extract_screenshots.py
+
 # Python cache
 __pycache__/
 *.py[cod]
